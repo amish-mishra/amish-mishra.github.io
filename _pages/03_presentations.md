@@ -2,6 +2,7 @@
 layout: post
 title: Presentations
 permalink: /presentations/
+nav_order: 3
 ---
 My professional experience includes delivering over 25 speeches, ranging from graduation addresses to research talks at national conferences, and earning several awards in presentation competitions. I am continually refining my communication skills through my role as a professor. Below are select highlights, including award-winning presentations from past competitions. Feel free to click on the videos and links to see more.
 <hr>

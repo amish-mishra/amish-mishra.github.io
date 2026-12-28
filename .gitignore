@@ -1,0 +1,15 @@
+# Local Ruby dependencies and configuration
+/vendor/bundle/
+/.bundle/
+
+# Jekyll-generated files
+/_site/
+/.jekyll-cache/
+/.jekyll-metadata
+/.sass-cache/
+
+# Local environment variables and OS clutter
+.env
+.env.*
+!.env.example
+.DS_Store

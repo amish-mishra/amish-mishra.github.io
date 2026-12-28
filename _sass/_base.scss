@@ -1,13 +1,19 @@
 $content-width: 800px;
 $main: #050369;
 $font-style: 'Open Sans', sans-serif;
-$font-color: #424242;
+$font-color: #4a4a4a;
 $link-color: #02336a;
 $link-hover-color: $main;
 $heading-font: 'Muli', sans-serif;
-$heading-font-color: #000000;
+$heading-font-color: #1a1a1a;
 $light: #E7EDF4;
-$header:  #dbd8f0;
+$header: #dbd8f0;
+
+:root {
+	--color-main: #050369;
+	--color-accent: #02336a;
+	--color-bg-header: #dbd8f0;
+}
 
 *,
 *::before,

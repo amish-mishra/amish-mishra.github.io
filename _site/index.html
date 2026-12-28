@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
 	<meta charset="utf-8">
 	<meta http-equiv="x-ua-compatible" content="ie=edge">
@@ -12,47 +12,42 @@
 	<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon/favicon-16x16.png">
 	<link rel="manifest" href="/assets/favicon/site.webmanifest">
 	<link rel="shortcut icon" href="/assets/favicon/favicon.ico">
-	<meta name="msapplication-TileColor" content="#da532c">
+	<meta name="msapplication-TileColor" content="#050369">
 	<meta name="msapplication-config" content="/assets/favicon/browserconfig.xml">
-	<meta name="theme-color" content="#ffffff">
-
-	<!-- Chrome, Firefox OS and Opera -->
-	<meta name="theme-color" content="#263959">
-	<!-- Windows Phone -->
-	<meta name="msapplication-navbutton-color" content="#263959">
-	<!-- iOS Safari -->
-	<meta name="apple-mobile-web-app-status-bar-style" content="#263959">
+	<meta name="theme-color" content="#050369">
+	<meta name="msapplication-navbutton-color" content="#050369">
+	<meta name="apple-mobile-web-app-status-bar-style" content="#050369">
 	
 	<title>Home</title>
 
 	<link rel="canonical" href="http://localhost:4000/">
-	<link href='https://fonts.googleapis.com/css?family=Open+Sans:400,300,700,800,600' rel='stylesheet' type='text/css'>
-	<link href='https://fonts.googleapis.com/css?family=Muli:400,300' rel='stylesheet' type='text/css'>
-
-	<!-- Google Fonts -->
-	<link href="https://fonts.googleapis.com/css?family=PT+Serif:400,700|Lato:300,400,700&display=swap" rel="stylesheet">
-	<!-- Font Awesome -->
-	<link rel="stylesheet" href="/css/font-awesome/css/font-awesome.min.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Muli:wght@400;600&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
 	<!-- Styles -->
 	<link rel="stylesheet" href="/css/main.css">
 	
 </head> 
 
 <body>
-  <aside>
-	<div class="container">
-		<nav>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <aside id="site-nav" class="site-nav">
+	<div class="container nav-container">
+		<button type="button" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-menu">
+			<span class="nav-toggle-bar"></span>
+			<span class="nav-toggle-bar"></span>
+			<span class="nav-toggle-bar"></span>
+		</button>
+		<nav id="nav-menu">
 			<ul>
-				 
-				<li><a href="/">Home</a></li>
-				  
-				<li><a href="/projects/">Projects</a></li>
-				  
-				<li><a href="/presentations/">Presentations</a></li>
-				   
-				<!-- <li><a href="/blog">Blog</a></li> -->
-			</ul>
-			</li>
+				
+				
+				<li><a href="/" class="active">Home</a></li>
+				
+				<li><a href="/projects/" class="">Projects</a></li>
+				
+				<li><a href="/presentations/" class="">Presentations</a></li>
+				
 			</ul>
 		</nav>
 	</div>
@@ -61,7 +56,7 @@
 <header>
 		<!-- <h1><a href="">Amish's personal website</a></h1> -->
 		<div class="cover-author-image">
-			<a href="/"><img id='author-img' src="/assets/img/Amish_Mishra_TU_headshot_cropped.jpg" alt="Amish Mishra"></a>
+			<a href="/"><img id='author-img' src="/assets/img/amish-headshot-low-res_straight_(square).jpg" alt="Amish Mishra"></a>
 		</div>
 		<div class="outer">
 			<div class="author-name">Amish Mishra, Ph.D.</div>
@@ -72,30 +67,47 @@
 		
 	</header>
 
-  <div class="container">
+  <main id="main-content" class="container">
     <h1>Home</h1>
 <p class="meta"></p>
 
 <div class="post">
-  <h3 id="shaping-knowledge-through-mathematics-data-and-education">Shaping Knowledge Through Mathematics, Data, and Education</h3>
+  <!-- ### Shaping Knowledge Through Mathematics, Data, and Education
 
-<p>Amish Mishra, Ph.D., serves as a tenure-track <a href="https://www.taylor.edu/employees/amish-mishra">assistant professor of mathematics at Taylor University</a> in the United States. He has played a key role in shaping the university’s data science program since joining in 2024.</p>
+Amish Mishra, Ph.D., serves as a tenure-track [assistant professor of mathematics at Taylor University](https://www.taylor.edu/employees/amish-mishra) in the United States. He has played a key role in shaping the university’s data science program since joining in 2024.
 
-<p>His career began with research in Topological Data Analysis (TDA) for protein structure analysis. Currently, his work includes providing statistical expertise to colleages in biological sciences and local industry partners, and mentoring students on meaningful projects. Recently, this has included analyzing atmospheric data from high-altitude balloon experiments.</p>
+His career began with research in Topological Data Analysis (TDA) for protein structure analysis. Currently, his work includes providing statistical expertise to colleages in biological sciences and local industry partners, and mentoring students on meaningful projects. Recently, this has included analyzing atmospheric data from high-altitude balloon experiments.
 
-<p>He is committed to advancing mathematics and data science education through innovative coursework and real-world problem-solving experiences for students.</p>
+He is committed to advancing mathematics and data science education through innovative coursework and real-world problem-solving experiences for students.
 
-<p>His CV is available upon request. Highlighted projects, publications, and presentations can be found under the tabs labeled:</p>
+His CV is available upon request. Highlighted projects, publications, and presentations can be found under the tabs labeled:
+- [Projects](/projects/)
+- [Presentations](/presentations/) -->
+
+<h3 id="topological-data-analysis-and-statistics-for-modern-biological-discovery">Topological Data Analysis and Statistics for Modern Biological Discovery</h3>
+
+<p>Amish Mishra, Ph.D., is a mathematician and data scientist specializing in topological data analysis (TDA) and statistical modeling for computational biology. He serves as a tenure-track <a href="https://www.taylor.edu/employees/amish-mishra">assistant professor of mathematics at Taylor University</a>, where he has helped expand the university’s data science program since 2024.</p>
+
+<p>Dr. Mishra’s research sits at the intersection of abstract mathematics and real-world biological insight. His work applies TDA, machine learning, and rigorous statistical methods to high-dimensional biological datasets, including protein structure analysis, single-cell RNA sequencing, and gene interaction networks. He also performs contract bioinformatics work in industry, where he develops mathematically grounded frameworks for uncovering structure, uncertainty, and mechanistic patterns in complex multi-omics data.</p>
+
+<p>As an educator, Dr. Mishra is committed to training the next generation of data-savvy scientists. He teaches courses in data science, statistics, and discrete mathematics with an emphasis on inclusive pedagogy, real datasets, and mathematically principled modeling. He also mentors undergraduate research teams working on data analysis for industry partners.</p>
+
+<p>His work reflects a belief that mathematics and data, practiced with clarity, rigor, and integrity, can advance both scientific discovery and human understanding.</p>
+
+<p>Explore his work at the following links:</p>
+
 <ul>
   <li><a href="/projects/">Projects</a></li>
   <li><a href="/presentations/">Presentations</a></li>
 </ul>
 
+<p>A full CV is available upon request.</p>
+
 
 </div>
 
-  </div>
-  
+  </main>
+
   <footer>
     <section class="contact">
       <h3 class="contact-title">Contact me</h3>
@@ -107,22 +119,41 @@
           <li><a href="https://facebook.com/" target="_blank"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
          -->
         
-          <li class="github"><a href="http://github.com/amish-mishra" target="_blank"><i class="fa fa-github"></i></a></li>
+          <li class="github"><a href="https://github.com/amish-mishra" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.635-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg></a></li>
         
         
-          <li class="linkedin"><a href="https://in.linkedin.com/in/mishra-amish" target="_blank"><i class="fa fa-linkedin"></i></a></li>
+          <li class="linkedin"><a href="https://linkedin.com/in/mishra-amish" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a></li>
         
         
-          <li class="email"><a href="mailto:amish_mishra [at] taylor [dot] edu"><i class="fa fa-envelope-o"></i></a></li>
+          <li class="email"><a href="mailto:amish_mishra [at] taylor [dot] edu" aria-label="Email"><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg></a></li>
         
       </ul>
     </section> <!-- End Section Contact -->
     <div class="copyright">
-      <p>2024 &copy; Amish Mishra</p>
+      <p>2026 &copy; Amish Mishra</p>
       <p class="gloria">Soli Deo Gloria</p>
-      <p>Website last updated: Dec. 26, 2024</p>
+      <p>Website last updated: Nov. 23, 2025</p>
     </div>
   </footer> <!-- End Footer -->
+
+  <script>
+    (function() {
+      var aside = document.getElementById('site-nav');
+      var btn = aside && aside.querySelector('.nav-toggle');
+      var menu = document.getElementById('nav-menu');
+      if (!btn || !menu) return;
+      btn.addEventListener('click', function() {
+        var open = aside.classList.toggle('nav-open');
+        btn.setAttribute('aria-expanded', open);
+      });
+      menu.querySelectorAll('a').forEach(function(a) {
+        a.addEventListener('click', function() {
+          aside.classList.remove('nav-open');
+          btn.setAttribute('aria-expanded', 'false');
+        });
+      });
+    })();
+  </script>
 </body>
 
 </html>

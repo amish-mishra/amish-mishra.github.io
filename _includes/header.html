@@ -1,13 +1,16 @@
-<aside>
-	<div class="container">
-		<nav>
+<aside id="site-nav" class="site-nav">
+	<div class="container nav-container">
+		<button type="button" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-menu">
+			<span class="nav-toggle-bar"></span>
+			<span class="nav-toggle-bar"></span>
+			<span class="nav-toggle-bar"></span>
+		</button>
+		<nav id="nav-menu">
 			<ul>
-				{% for page in site.pages %} {% if page.title %}
-				<li><a href="{{ page.url | prepend: site.baseurl }}">{{ page.title }}</a></li>
-				{% endif %} {% endfor %}
-				<!-- <li><a href="{{ "/blog" | prepend: site.baseurl }}">Blog</a></li> -->
-			</ul>
-			</li>
+				{% assign nav_pages = site.pages | where_exp: "p", "p.nav_order" | sort: "nav_order" %}
+				{% for node in nav_pages %}
+				<li><a href="{{ node.url | prepend: site.baseurl }}" class="{% if page.url == node.url %}active{% endif %}">{{ node.title }}</a></li>
+				{% endfor %}
 			</ul>
 		</nav>
 	</div>

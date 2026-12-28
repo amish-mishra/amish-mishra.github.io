@@ -2,6 +2,7 @@
 layout: post
 title: Projects
 permalink: /projects/
+nav_order: 2
 ---
 <!-- ### Projects  -->
 <!-- (on [Github](https://github.com/amish-mishra)) -->

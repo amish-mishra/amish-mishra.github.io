@@ -2,6 +2,7 @@
 layout: post
 title: Home
 permalink: /
+nav_order: 1
 ---
 <!-- ### Shaping Knowledge Through Mathematics, Data, and Education
 

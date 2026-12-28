@@ -1,22 +1,49 @@
+@use "base" as *;
+
+/* Skip link: visible on focus for keyboard users */
+.skip-link {
+	position: absolute;
+	top: -3rem;
+	left: 0.5rem;
+	z-index: 100;
+	padding: 0.5rem 1rem;
+	background: $main;
+	color: #fff;
+	font-weight: 600;
+	text-decoration: none;
+	border-radius: 0 0 4px 0;
+	transition: top 0.15s ease;
+}
+.skip-link:focus {
+	top: 0;
+	outline: 2px solid $main;
+	outline-offset: 2px;
+}
+
 body {
 	margin: 0;
 	color: $font-color;
 	font-family: $font-style;
-	font-size: 1.1em;
-	line-height: 1.6;
+	font-size: 1.05rem;
+	line-height: 1.7;
 	-webkit-font-smoothing: antialiased;
 }
+
+p {
+	margin: 0 0 1.1em;
+}
+
 h1,
 h2,
 h3 {
 	font-weight: 600;
 	color: $heading-font-color;
 	font-family: $heading-font;
-	line-height: 1.5;
+	line-height: 1.35;
 }
 h1 {
 	color: $main;
-	font-size: 2.5em;
+	font-size: clamp(1.75rem, 4vw, 2.5rem);
 	a,
 	a:visited {
 		text-decoration: none;
@@ -24,37 +51,54 @@ h1 {
 	}
 }
 h2 {
-	font-size: 2em;
+	font-size: clamp(1.35rem, 3vw, 2rem);
+	margin: 1.5em 0 0.5em;
+}
+h3 {
+	font-size: clamp(1.15rem, 2.5vw, 1.5rem);
+	margin: 1.25em 0 0.4em;
 }
 a,
 a:visited {
 	color: $link-color;
-	// text-decoration: underline;
-	// font-weight: bold;
 }
 a:hover {
 	color: $link-hover-color;
-	// text-decoration: underline;
+}
+a:focus-visible {
+	outline: 2px solid $main;
+	outline-offset: 2px;
 }
 
 
 header {
-	// background: $header;
-	background-image:url("/assets/img/aca_commencement2.jpg");
-	background-color: $header; /* Used if the image is unavailable */
-	height: 0px; /* You must set a specified height */
-	background-position: top, center; /* Center the image */
-	background-repeat: no-repeat; /* Do not repeat the image */
-	background-size: cover; /* Resize the background image to cover the entire container */
-	// -webkit-filter: brightness(0.95);
-	// filter: brightness(0.95);
-	padding: 0px 15px;
+	position: relative;
+	background-image: url("/assets/img/aca_commencement2.jpg");
+	background-color: $header;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	padding: 0 15px;
 	text-align: center;
 	margin: 50px 0 0;
-	height: 30vh;
+	min-height: 30vh;
 	display: flex;
 	justify-content: center;
 	align-items: center;
+}
+
+header::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	background: linear-gradient(to bottom, rgba(5, 3, 105, 0.5) 0%, rgba(0, 0, 0, 0.55) 100%);
+	pointer-events: none;
+}
+
+header .cover-author-image,
+header .outer {
+	position: relative;
+	z-index: 1;
 }
 main {
 	padding: 0 15px;
@@ -155,12 +199,21 @@ time {
 	-o-transition: all 350ms cubic-bezier(0.13, 0.43, 0.54, 1.82);
 	transition: all 350ms cubic-bezier(0.13, 0.43, 0.54, 1.82);
   }
+  .contact ul li a .icon {
+	display: block;
+	width: 24px;
+	height: 24px;
+  }
   
   .contact ul li a:hover {
 	color: #333030;
 	-webkit-transform: scale(1.2);
 		-ms-transform: scale(1.2);
 			transform: scale(1.2);
+  }
+  .contact ul li a:focus-visible {
+	outline: 2px solid $main;
+	outline-offset: 2px;
   }
   
   footer .copyright {
@@ -169,21 +222,29 @@ time {
 	margin: 0;
   }
 
-.author-name {
-font-family: arial;
-margin: 0 0 0px;
-position: relative;
-padding-bottom: 0px;
-font-size: 24px;
-// text-transform: uppercase;
-color: #ffffff;
-font-weight: 500;
+header .outer {
+	display: flex;
+	flex-direction: column;
+	gap: 0.15rem;
+	align-items: center;
 }
+
+.author-name {
+	font-family: $heading-font, arial, sans-serif;
+	margin: 0;
+	font-size: clamp(1.2rem, 3vw, 1.5rem);
+	color: #fff;
+	font-weight: 600;
+	text-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+
 .inner {
 	position: relative;
-	color: #ffffff;
-	text-align: left
-  }
+	color: rgba(255, 255, 255, 0.95);
+	text-align: center;
+	font-size: 0.95em;
+	text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+}
 
 #author-img {
 width: 100%;
@@ -211,15 +272,55 @@ img {
   
 /* Aside */
 
+aside.site-nav .nav-container {
+	display: flex;
+	align-items: center;
+}
+
+.nav-toggle {
+	display: none;
+	width: 44px;
+	height: 44px;
+	padding: 10px;
+	margin: 0 0 0 auto;
+	background: transparent;
+	border: none;
+	cursor: pointer;
+	flex-direction: column;
+	justify-content: center;
+	gap: 5px;
+}
+.nav-toggle:focus-visible {
+	outline: 2px solid $main;
+	outline-offset: 2px;
+}
+.nav-toggle-bar {
+	display: block;
+	width: 22px;
+	height: 2px;
+	background: $main;
+	border-radius: 1px;
+	transition: transform 0.2s ease, opacity 0.2s ease;
+}
+aside.site-nav.nav-open .nav-toggle-bar:nth-child(1) {
+	transform: translateY(7px) rotate(45deg);
+}
+aside.site-nav.nav-open .nav-toggle-bar:nth-child(2) {
+	opacity: 0;
+}
+aside.site-nav.nav-open .nav-toggle-bar:nth-child(3) {
+	transform: translateY(-7px) rotate(-45deg);
+}
+
 aside {
 	position: fixed;
 	top: 0;
 	left: 0;
 	background: #fff;
 	width: 100%;
-	z-index: 2;
-	// border-bottom: 1px solid adjust-color($light, $lightness: 30%);
-	box-shadow: 0px 1px 1px RGBA(4, 25, 54, .1);
+	z-index: 10;
+	box-shadow: 0 2px 8px rgba(4, 25, 54, 0.08);
+	border-bottom: 1px solid rgba(0, 0, 0, 0.06);
 	nav {
 		float: left;
 		max-width: 800px;
@@ -245,6 +346,15 @@ aside {
 						text-decoration: none;
 						color: $main;
 					}
+					&.active {
+						background: $header;
+						color: $main;
+						font-weight: 600;
+					}
+					&:focus-visible {
+						outline: 2px solid $main;
+						outline-offset: 2px;
+					}
 				}
 			}
 		}
@@ -256,13 +366,50 @@ aside {
 	}
 }
 
+@media (max-width: 768px) {
+	.nav-toggle {
+		display: flex;
+	}
+	aside.site-nav .nav-container {
+		flex-wrap: wrap;
+	}
+	aside.site-nav nav {
+		float: none;
+		width: 100%;
+		order: 3;
+		display: none;
+		background: #fff;
+		box-shadow: 0 4px 8px rgba(4, 25, 54, 0.1);
+		border-top: 1px solid rgba(0, 0, 0, 0.06);
+	}
+	aside.site-nav.nav-open nav {
+		display: block;
+	}
+	aside.site-nav nav ul {
+		display: block;
+		padding: 0;
+	}
+	aside.site-nav nav ul li {
+		float: none;
+		border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+	}
+	aside.site-nav nav ul li:last-child {
+		border-bottom: none;
+	}
+	aside.site-nav nav ul li a {
+		padding: 14px 20px;
+	}
+}
+
 .gloria{
 	font-family: "Lucida Handwriting", "Courier New", monospace;
 }
 
 footer {
 	text-align: center;
-	padding: 40px;
+	padding: 2.5rem 20px;
+	margin-top: 2rem;
+	border-top: 1px solid rgba(0, 0, 0, 0.06);
 }
 
 @media print {

@@ -1,15 +1,35 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   {% include head.html %}
 
 <body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   {% include header.html %}
 
-  <div class="container">
+  <main id="main-content" class="container">
     {{ content }}
-  </div>
-  
+  </main>
+
   {% include footer.html %}
+
+  <script>
+    (function() {
+      var aside = document.getElementById('site-nav');
+      var btn = aside && aside.querySelector('.nav-toggle');
+      var menu = document.getElementById('nav-menu');
+      if (!btn || !menu) return;
+      btn.addEventListener('click', function() {
+        var open = aside.classList.toggle('nav-open');
+        btn.setAttribute('aria-expanded', open);
+      });
+      menu.querySelectorAll('a').forEach(function(a) {
+        a.addEventListener('click', function() {
+          aside.classList.remove('nav-open');
+          btn.setAttribute('aria-expanded', 'false');
+        });
+      });
+    })();
+  </script>
 </body>
 
 </html>
