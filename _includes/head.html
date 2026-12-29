@@ -2,7 +2,46 @@
 	<meta charset="utf-8">
 	<meta http-equiv="x-ua-compatible" content="ie=edge">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<meta property="og:image" content="">
+	<meta name="description" content="{% if page.description %}{{ page.description }}{% else %}{{ site.description }}{% endif %}">
+	<meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
+	<meta property="og:title" content="{% if page.title %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }}{% endif %}">
+	<meta property="og:description" content="{% if page.description %}{{ page.description }}{% else %}{{ site.description }}{% endif %}">
+	<meta property="og:url" content="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}">
+	<meta property="og:image" content="{{ site.url }}/assets/img/amish-headshot-low-res_straight_(square).jpg">
+	<meta property="og:image:alt" content="Amish Mishra">
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="{% if page.title %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }}{% endif %}">
+	<meta name="twitter:description" content="{% if page.description %}{{ page.description }}{% else %}{{ site.description }}{% endif %}">
+	<meta name="twitter:image" content="{{ site.url }}/assets/img/amish-headshot-low-res_straight_(square).jpg">
+
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": "Person",
+		"name": "Amish Mishra",
+		"alternateName": "{{ site.author-title }}",
+		"url": "{{ site.url }}",
+		"image": "{{ site.url }}/assets/img/{{ site.author-img }}",
+		"jobTitle": "{{ site.about-author }}",
+		"affiliation": {
+			"@type": "CollegeOrUniversity",
+			"name": "Taylor University",
+			"url": "https://www.taylor.edu"
+		},
+		"knowsAbout": [
+			"Topological data analysis",
+			"Computational biology",
+			"Statistics",
+			"Machine learning",
+			"Mathematics education"
+		],
+		"sameAs": [
+			"https://github.com/{{ site.social-github }}",
+			"https://www.linkedin.com/in/{{ site.social-linkedin }}/",
+			"https://scholar.google.com/citations?hl=en&user={{ site.social-scholar }}"
+		]
+	}
+	</script>
 
 	<!-- Favicon -->
 	<link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon/apple-touch-icon.png">

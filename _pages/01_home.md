@@ -1,38 +1,45 @@
 ---
-layout: post
+layout: page
 title: Home
+description: Amish Mishra, Ph.D. is an applied data scientist and computational biologist using statistics, machine learning, cloud computing, and technical communication to solve meaningful scientific problems.
 permalink: /
 nav_order: 1
 ---
-<!-- ### Shaping Knowledge Through Mathematics, Data, and Education
+### I turn complex scientific data into clear decisions and useful tools
 
-Amish Mishra, Ph.D., serves as a tenure-track [assistant professor of mathematics at Taylor University](https://www.taylor.edu/employees/amish-mishra) in the United States. He has played a key role in shaping the university’s data science program since joining in 2024.
+Amish Mishra, Ph.D., is an applied data scientist and computational biologist who combines rigorous statistics, machine learning, and scientific software to solve problems in biology and other complex domains. His experience includes scalable bioinformatics, multi-omics analysis, topological data analysis, cloud-based workflows, and clear communication across technical and nontechnical teams.
 
-His career began with research in Topological Data Analysis (TDA) for protein structure analysis. Currently, his work includes providing statistical expertise to colleages in biological sciences and local industry partners, and mentoring students on meaningful projects. Recently, this has included analyzing atmospheric data from high-altitude balloon experiments.
+<div class="profile-grid" aria-label="Areas of work">
+<article class="profile-card">
+<h3>Analyze Complex Data</h3>
+<p>Uses statistical modeling, machine learning, topological methods, and bioinformatics to find patterns in high-dimensional scientific datasets.</p>
+</article>
+<article class="profile-card">
+<h3>Build Reproducible Tools</h3>
+<p>Develops Python and R workflows, scientific software, Docker-based environments, and cloud solutions with AWS EC2 and S3.</p>
+</article>
+<article class="profile-card">
+<h3>Communicate and Lead</h3>
+<p>Translates technical findings for diverse audiences, mentors teams, leads technical programs, and builds practical solutions across disciplines.</p>
+</article>
+</div>
 
-He is committed to advancing mathematics and data science education through innovative coursework and real-world problem-solving experiences for students.
+### How I approach a problem
 
-His CV is available upon request. Highlighted projects, publications, and presentations can be found under the tabs labeled:
-- [Projects](/projects/)
-- [Presentations](/presentations/) -->
+1. **Clarify the decision or question** so analysis stays connected to a useful outcome.
+2. **Understand the domain** with subject-matter experts and responsible methods.
+3. **Build an interpretable solution** that balances performance, uncertainty, and maintainability.
+4. **Make the work reproducible** through documented code, automation, and clear validation.
+5. **Communicate the result** honestly, including limitations and next steps.
 
+### Looking toward meaningful work
 
-### Topological Data Analysis and Statistics for Modern Biological Discovery
+I am drawn to organizations that use mathematics and data responsibly to improve health, science, education, or communities. I want to combine technical depth, clear communication, and service to help teams make difficult problems understandable and act on evidence.
 
-Amish Mishra, Ph.D., is a mathematician and data scientist specializing in topological data analysis (TDA) and statistical modeling for computational biology. He serves as a tenure-track [assistant professor of mathematics at Taylor University](https://www.taylor.edu/employees/amish-mishra), where he has helped expand the university's data science program since 2024.
+Explore selected work:
 
-Dr. Mishra's research sits at the intersection of abstract mathematics and real-world biological insight. His work applies TDA, machine learning, and rigorous statistical methods to high-dimensional biological datasets, including protein structure analysis, single-cell RNA sequencing, and gene interaction networks. He also performs contract bioinformatics work in industry, where he develops mathematically grounded frameworks for uncovering structure, uncertainty, and mechanistic patterns in complex multi-omics data.
+* [Industry and research projects](/projects/)
+* [Technical talks and presentations](/presentations/)
+* [GitHub](https://github.com/amish-mishra)
 
-As an educator, Dr. Mishra is committed to training the next generation of data-savvy scientists. He teaches courses in data science, statistics, and discrete mathematics with an emphasis on inclusive pedagogy, real datasets, and mathematically principled modeling. He also mentors undergraduate research teams working on data analysis for industry partners.
-
-His work reflects a belief that mathematics and data, practiced with clarity, rigor, and integrity, can advance both scientific discovery and human understanding.
-
-Explore his work at the following links:
-
-* [Projects](/projects/)
-* [Presentations](/presentations/)
-
-A full CV is available upon request.
-
-
-
+For collaborations or opportunities, connect on [LinkedIn](https://www.linkedin.com/in/mishra-amish/) or [GitHub](https://github.com/amish-mishra).

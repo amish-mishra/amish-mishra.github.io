@@ -1,14 +1,16 @@
-title: Amish's personal website
+title: Amish Mishra
+description: Applied data scientist and computational biologist using statistics, machine learning, and technical communication to solve meaningful scientific problems.
 
 # Author Settings
 author: Amish Mishra # add your name
 author-title: Amish Mishra, Ph.D.
 author-img: amish-headshot-low-res_straight_(square).jpg # add your photo
-about-author: Assistant Professor
+about-author: Applied Data Scientist & Professor
 department: Mathematics Department
 location: Taylor University 
 social-github: amish-mishra # add your Github handle
 social-linkedin: mishra-amish # add your Linkedin handle
+social-scholar: Ed_qwXsAAAAJ
 social-email: amish_mishra [at] taylor [dot] edu # add your Email address
 url: "https://amish-mishra.github.io"
 updated_date: Nov. 23, 2025
@@ -23,3 +25,6 @@ exclude:
 - _pages/04_contact.md
 
 google_analytics: "G-5151W1N1EK"
+
+plugins:
+- jekyll-sitemap

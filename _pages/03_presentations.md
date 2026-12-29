@@ -1,42 +1,65 @@
 ---
-layout: post
-title: Presentations
+layout: page
+title: Speaking
+description: Technical talks, industry presentations, and award-winning speaking by applied data scientist Amish Mishra.
 permalink: /presentations/
 nav_order: 3
 ---
-My professional experience includes delivering over 25 speeches, ranging from graduation addresses to research talks at national conferences, and earning several awards in presentation competitions. I am continually refining my communication skills through my role as a professor. Below are select highlights, including award-winning presentations from past competitions. Feel free to click on the videos and links to see more.
+I translate complex work in data science, statistics, biology, mathematics, and AI for technical and nontechnical audiences. My speaking experience includes industry presentations, national conferences, educational innovation, public research communication, and award-winning thesis presentations.
+
 <hr>
 
-### 2023 3MT Competition Runner-up and People's Choice Award
+<div class="presentation-grid">
+<article class="presentation-card">
+<h3>Applied Data Science and Industry Collaboration</h3>
+<ul>
+<li><strong>Amgen:</strong> “Omics with Topological Data Analysis,” an industry presentation on multi-omics analysis and topological methods.</li>
+<li><strong>MAA MathFest 2025:</strong> “Applied Data Science: Mentoring Students Through Industry-Focused Research.”</li>
+<li><strong>Joint Statistical Meetings 2026:</strong> “Developing Data Evangelists as Catalysts for Community Impact,” presented in Boston.</li>
+</ul>
+</article>
+
+<article class="presentation-card">
+<h3>Technical Research and Scientific Communication</h3>
+<ul>
+<li>Joint Mathematics Meetings presentations on protein stability, topological data analysis, and sleep-wake classification.</li>
+<li>MAA MathFest presentations on protein-stability predictions and topological features.</li>
+<li>SIAM and Data-Driven Science presentations on Delaunay-Rips methods and machine learning.</li>
+</ul>
+</article>
+
+<article class="presentation-card">
+<h3>2023 3MT Competition Runner-up and People's Choice Award</h3>
 <div class='video_imgs'>
-    <a href="https://www.youtube.com/watch?v=JT62acVG7zA"><img src="/assets/img/3mt_2023_screenshot_play.png" alt="Amish Mishra, FAU 2023 3MT® Competitor"></a>
+    <a href="https://www.youtube.com/watch?v=JT62acVG7zA"><img src="/assets/img/3mt_2023_screenshot_play.png" alt="Amish Mishra, FAU 2023 3MT competitor" loading="lazy"></a>
 </div> 
-* Awarded Runner-up and the People's Choice award for 3 minute presentation of thesis work at FAU in 2023
+<ul>
+<li>Awarded Runner-up and the People's Choice award for a 3-minute presentation of thesis work at FAU in 2023.</li>
+<li>University article: <a href="https://www.fau.edu/newsdesk/articles/fau-announces-winners-2023-three-minute-thesis">FAU Announces Winners of 2023 "Three Minute Thesis (3MT®) Competition"</a></li>
+</ul>
+</article>
 
-* University article: [FAU Announces Winners of 2023 'Three Minute Thesis (3MT®) Competition'](https://www.fau.edu/newsdesk/articles/fau-announces-winners-2023-three-minute-thesis)
-
-* Description of competition: *The [Three Minute Thesis](https://threeminutethesis.uq.edu.au/higher-degrees-researchstart-your-3mt-journey-here) competition celebrates the exciting research conducted by Doctor of Philosophy students. Developed by The University of Queensland, 3MT cultivates students’ academic, presentation, and research communication skills.The competition supports their capacity to effectively explain their research in three minutes, in a language appropriate to a non-specialist audience.*
-
-
-### 2022 Ignite Off! National Competition 1st Place
-
+<article class="presentation-card">
+<h3>2022 Ignite Off! National Competition 1st Place</h3>
 <div class='video_imgs'>
-    <a href="https://vimeo.com/734537714"><img src="/assets/img/ignite-off_screenshot_play.png" alt="Ignite off! talk"></a>
+    <a href="https://vimeo.com/734537714"><img src="/assets/img/ignite-off_screenshot_play.png" alt="Ignite Off talk" loading="lazy"></a>
 </div>
 
-* Awarded 1st place for 5 minute presentation on internship work at Oak Ridge National Laboratory 
+<ul>
+<li>Awarded 1st place for a 5-minute presentation on internship work at Oak Ridge National Laboratory.</li>
+<li>ORISE article: <a href="https://orise.orau.gov/news/archive/2022/first-all-orise-ignite-off-competition-names-ornl-intern-as-its-winner.html">First all-ORISE Ignite Off Competition names ORNL intern as its winner</a></li>
+</ul>
+</article>
 
-* ORISE article: [First all-ORISE Ignite Off Competition names ORNL intern as its winner](https://orise.orau.gov/news/archive/2022/first-all-orise-ignite-off-competition-names-ornl-intern-as-its-winner.html)
-
-* Description of competition: *Hosted by the Oak Ridge Institute for Science and Education (ORISE), the annual [Ignite Off!](https://orise.orau.gov/resources/stem/professional-development/during-the-internship/ignite-off-competition.html) competition showcases the talents of interns from participating federal agencies and offices as they share their research through Ignite Talks. Each competitor has five minutes to present their project, using 20 picture-centric slides that automatically advance every 15 seconds.*
-
-
-
-### 2021 3MT Competition Runner-up
+<article class="presentation-card">
+<h3>2021 3MT Competition Runner-up</h3>
 
 <div class='video_imgs'>
-    <a href="https://youtu.be/IsaGI1OBNhE"><img src="/assets/img/3mt_thesis_screeshot_play.png" alt="Seeing Data: For Now We see Dimly, but Soon We Will See Shape to Shape"></a>
+    <a href="https://youtu.be/IsaGI1OBNhE"><img src="/assets/img/3mt_thesis_screeshot_play.png" alt="Seeing Data: For Now We See Dimly" loading="lazy"></a>
 </div>
 
-* Awarded Runner-up for 3 minute presentation of thesis work at FAU in 2022
-* Description of competition: *The [Three Minute Thesis](https://threeminutethesis.uq.edu.au/higher-degrees-researchstart-your-3mt-journey-here) competition celebrates the exciting research conducted by Doctor of Philosophy students. Developed by The University of Queensland, 3MT cultivates students’ academic, presentation, and research communication skills.The competition supports their capacity to effectively explain their research in three minutes, in a language appropriate to a non-specialist audience.*
+<ul>
+<li>Awarded Runner-up for a 3-minute presentation of thesis work at FAU in 2021.</li>
+</ul>
+</article>
+</div>

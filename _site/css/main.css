@@ -1,4 +1,3 @@
-@charset "UTF-8";
 :root {
   --color-main: #050369;
   --color-accent: #02336a;
@@ -429,6 +428,79 @@ aside nav:after {
   font-family: "Lucida Handwriting", "Courier New", monospace;
 }
 
+.project-grid,
+.presentation-grid,
+.profile-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin: 1.5rem 0;
+}
+
+.profile-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.project-card,
+.presentation-card,
+.profile-card {
+  border: 1px solid rgba(5, 3, 105, 0.12);
+  border-radius: 10px;
+  padding: 1.25rem;
+  background: #fff;
+  box-shadow: 0 6px 18px rgba(4, 25, 54, 0.06);
+}
+
+.project-card h3,
+.presentation-card h3,
+.profile-card h3 {
+  margin-top: 0;
+}
+
+.profile-card p {
+  margin-bottom: 0;
+}
+
+.experience-list {
+  display: grid;
+  gap: 1.25rem;
+  margin: 1.5rem 0;
+}
+
+.experience-item {
+  border-left: 4px solid #050369;
+  border-radius: 0 10px 10px 0;
+  padding: 0.75rem 1.25rem 1rem;
+  background: #fff;
+  box-shadow: 0 6px 18px rgba(4, 25, 54, 0.06);
+}
+
+.experience-item h3 {
+  margin-top: 0.25rem;
+}
+
+.project-card .video_imgs,
+.presentation-card .video_imgs {
+  margin: 0.75rem 0 1rem;
+}
+
+.project-card .video_imgs img,
+.presentation-card .video_imgs img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+@media (max-width: 768px) {
+  .project-grid,
+  .presentation-grid,
+  .profile-grid {
+    grid-template-columns: 1fr;
+  }
+}
 footer {
   text-align: center;
   padding: 2.5rem 20px;
@@ -437,7 +509,7 @@ footer {
 }
 
 @media print {
-  header, footer, aside, form, … {
+  header, footer, aside, form {
     display: none;
   }
   article {
