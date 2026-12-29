@@ -7,7 +7,7 @@ nav_order: 1
 ---
 ### I turn complex scientific data into clear decisions and useful tools
 
-Amish Mishra, Ph.D., is an applied data scientist and computational biologist who combines rigorous statistics, machine learning, and scientific software to solve problems in biology and other complex domains. His experience includes scalable bioinformatics, multi-omics analysis, topological data analysis, cloud-based workflows, and clear communication across technical and nontechnical teams.
+Amish Mishra, Ph.D., is an applied data scientist and professor who combines rigorous statistics, machine learning, and scientific software to solve problems in biology and other complex domains. His experience includes scalable bioinformatics, multi-omics analysis, topological data analysis, cloud-based workflows, and clear communication across technical and nontechnical teams.
 
 <div class="profile-grid" aria-label="Areas of work">
 <article class="profile-card">
@@ -32,9 +32,9 @@ Amish Mishra, Ph.D., is an applied data scientist and computational biologist wh
 4. **Make the work reproducible** through documented code, automation, and clear validation.
 5. **Communicate the result** honestly, including limitations and next steps.
 
-### Looking toward meaningful work
+### Principles for meaningful work
 
-I am drawn to organizations that use mathematics and data responsibly to improve health, science, education, or communities. I want to combine technical depth, clear communication, and service to help teams make difficult problems understandable and act on evidence.
+I value organizations that use mathematics and data responsibly to improve health, science, education, or communities. My work combines technical depth, clear communication, and practical service to make difficult problems understandable and help teams act on evidence.
 
 Explore selected work:
 
