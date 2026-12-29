@@ -11,9 +11,22 @@ bundle exec jekyll serve
 
 The local site is available at `http://localhost:4000`.
 
+## Writing blog posts
+
+Add a Markdown file to `_posts/` named `YYYY-MM-DD-title.md`, following
+the placeholder post as an example. Set `layout: post`, a title, and an
+optional description in its front matter, then write the article below it.
+Posts automatically appear on the blog page, newest first. Posts dated in
+the future are not published until their date.
+
+Preview with `bundle exec jekyll serve`, then commit and push the post to
+the branch used to publish the site. Replace or remove the placeholder
+post when your first article is ready.
+
 ## Repository layout
 
 - `_pages/`: Public website pages
+- `_posts/`: Blog posts
 - `_layouts/`: Jekyll page layouts
 - `_includes/`: Shared head, navigation, and footer components
 - `_sass/` and `css/`: Stylesheets

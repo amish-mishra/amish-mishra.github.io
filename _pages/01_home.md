@@ -5,7 +5,7 @@ description: Amish Mishra, Ph.D. is an applied data scientist and computational 
 permalink: /
 nav_order: 1
 ---
-### I turn complex scientific data into clear decisions and useful tools
+### Transforming Complex Scientific Data into Actionable Decisions and Practical Tools
 
 Amish Mishra, Ph.D., is an applied data scientist and professor who combines rigorous statistics, machine learning, and scientific software to solve problems in biology and other complex domains. His experience includes scalable bioinformatics, multi-omics analysis, topological data analysis, cloud-based workflows, and clear communication across technical and nontechnical teams.
 
@@ -24,7 +24,7 @@ Amish Mishra, Ph.D., is an applied data scientist and professor who combines rig
 </article>
 </div>
 
-### How I approach a problem
+### My approach to a problem
 
 1. **Clarify the decision or question** so analysis stays connected to a useful outcome.
 2. **Understand the domain** with subject-matter experts and responsible methods.
